@@ -109,3 +109,5 @@ $$\mathcal{L}_{\text{AI}} = \mathbb{E}_{\mathbf{x} \sim p_{\text{data}}} \left[ 
 <div align="center">
   <sub><i>"The most incomprehensible thing about the universe is that it is comprehensible." — Albert Einstein</i></sub>
 </div>
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=ichbingautam&label=Profile%20views&color=0e75b6&style=flat" alt="ichbingautam" /> </p>
